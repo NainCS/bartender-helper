@@ -1,0 +1,6 @@
+.env
+node_modules/
+.DS_Store
+
+# Cocktail photography excluded: sourced third-party images, not ours to redistribute.
+public/images/Cocktails/

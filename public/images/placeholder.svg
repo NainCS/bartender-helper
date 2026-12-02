@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="No photo available">
+  <rect width="200" height="200" rx="8" fill="#1f2630"/>
+  <g stroke="#6b7a8f" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 62 L140 62 L100 108 Z"/>
+    <path d="M100 108 L100 142"/>
+    <path d="M78 142 L122 142"/>
+  </g>
+  <circle cx="126" cy="74" r="6" fill="#7e8da1"/>
+  <text x="100" y="176" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#6b7a8f" text-anchor="middle">No photo</text>
+</svg>

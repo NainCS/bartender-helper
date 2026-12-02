@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List of Spirits</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <nav class="navegation-section">
+        <h1>Bartender helper website</h1>
+        <br>
+        <ul class="menu-options">
+            <li><a href="/">Home</a></li> 
+            <li><a href="/cocktails">Cocktails</a></li> 
+            <li><a href="/spirits">Alcoholic Spirits</a></li> 
+            <li><a href="/syrups ">Syrups</a></li> 
+        </ul>
+    </nav>
+
+    <main class="Cocktail-List">
+        <section class="welcome-section">
+            <h2>All Alcoholic Spirits</h2>
+            <p>Browse the list of all Alcoholic spirits and liqueurs used in the bar.</p>
+        </section>
+
+        <section class="display-section">
+            <h3>Statistics of spirits per cocktails</h3>
+            <p>Here you are gonna see a chart to see what cocktails of the menu use a specific spirit, and realized which spirit is used the most.</p>
+            <canvas id="SpiritsChart"></canvas>
+        </section>
+
+        <section class="display-section">
+            <h2>Spirits List</h2>
+            <div id="SpiritsList">
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>x23368730</p>
+        <p>Data Science Student at NCI</p>
+        <p>Web Application and Development</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/spirits.js"></script>
+</body>
+</html>

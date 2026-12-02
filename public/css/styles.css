@@ -1,0 +1,323 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background: url("../images/Backgrounds/background.jpg") no-repeat center center fixed;
+    background-size: cover;        
+    background-position: right center;   
+    background-attachment: fixed; 
+
+    color: #ffe9d6; 
+    display: flex;
+    flex-direction: column;
+}
+
+strong {
+    display: block;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 0.75rem;
+    color: #ffe9d6; 
+}
+
+.Cocktail-List {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+}
+
+#CocktailList li {
+    text-align: center;          
+    list-style: none;            
+}
+#CocktailList button {
+    margin: 10px auto 0 auto;    
+    display: block;
+}
+
+#itemResult li {
+    text-align: center;          
+    list-style: none;            
+}
+
+#itemResult button {
+    margin: 10px auto 0 auto;    
+    display: block;
+}
+
+.ResultInformation {
+    text-align: center;          
+}
+
+.ResultInformation img {
+    display: block;
+    margin: 0 auto 15px auto;    
+}
+
+.ResultInformation button {
+    display: block;
+    margin: 0 auto 15px auto;    
+}
+
+.ResultInformation ul {
+    text-align: center;
+    list-style: none;            
+    padding-left: 0;
+}
+
+.ResultInformation li {
+    text-align: center;          
+}
+
+.ResultInformation p {
+    text-align: center !important;
+}
+
+
+.navegation-section {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 1rem 0.5rem 1.2rem;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.navegation-section h1 {
+    margin-bottom: 0.5rem;
+}
+
+.menu-options {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+}
+
+.menu-options li a {
+    display: inline-block;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    text-decoration: none;
+
+    background-color: #ffe9d6;
+    color: #2b0f05;          
+    font-weight: 600;
+    font-size: 0.95rem;
+
+    border: 1px solid rgba(7, 26, 54, 0.7);
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.menu-options li a:hover {
+    background-color: #ffe9d6;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+
+.welcome-section,
+.searching-section,
+.display-section,
+.displayCocktails {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 1.2rem 1rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+}
+
+.welcome-section p,
+.searching-section p,
+.display-section p {
+    text-align: center;
+}
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    margin-top: 0.8rem;
+}
+
+.search-form div {
+    text-align: center;
+}
+
+#itemName {
+    padding: 0.45rem 0.6rem;
+    border-radius: 4px;
+    border: none;
+    width: 240px;
+    max-width: 80%;
+    margin-bottom: 0.6rem;
+}
+
+
+.buttonCodeSearch {
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+
+    background-color: #ffe9d6;
+    color: #2b0f05;
+    font-weight: 600;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.buttonCodeSearch:hover {
+    background-color: #ff8a65;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+
+#itemResult,
+#CocktailList,
+#SpiritsList,
+#SyrupsList {
+    margin-top: 1rem;
+}
+
+#itemResult > div,
+#CocktailList > div,
+#SpiritsList > div,
+#SyrupsList > div {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+/* Center item titles */
+#itemResult > div h3,
+#CocktailList > div h3,
+#SpiritsList > div h3,
+#SyrupsList > div h3 
+#ResultInformation p{
+    text-align: center !important;
+    margin-bottom: 0.5rem;
+}
+
+/* Bigger images inside the cards */
+#itemResult img,
+#CocktailList img,
+#SpiritsList img,
+#SyrupsList img {
+    width: 280px;      
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 0.6rem; 
+}
+
+#itemResult p,
+#itemResult ul,
+#CocktailList p,
+#CocktailList ul,
+#SpiritsList p,
+#SpiritsList ul,
+#SyrupsList p,
+#SyrupsList ul {
+    text-align: center !important;
+    color: #ffe9d6;
+}
+
+/* Buttons inside the cards (e.g. "View details") */
+#CocktailList button,
+#SpiritsList button,
+#SyrupsList button,
+#itemResult button {
+    margin-top: 0.6rem;
+    padding: 0.35rem 0.9rem;
+    border: none;
+    border-radius: 999px;
+    background-color: #ff7043;
+    color: #2b0f05;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+#CocktailList button:hover,
+#SpiritsList button:hover,
+#SyrupsList button:hover,
+#itemResult button:hover {
+    background-color: #ff8a65;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.35);
+}
+
+#SpiritsChart {
+    max-width: 350px;  
+    margin: 0 auto;     
+    display: block;     
+}
+
+
+
+a {
+    color: #ffddc1;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+
+.footer {
+    margin-top: auto;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 0.6rem;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+#SyrupsList ul,
+#SpiritsList ul {
+    list-style-type: none !important;
+    padding-left: 0 !important;
+}
+
+#SyrupsList li,
+#SpiritsList li {
+    list-style-type: none !important;
+    text-align: center !important;
+}
+
+/* Center h4 elements in the ResultInformation section */
+#ResultInformation h4 {
+    text-align: center !important;
+    margin-bottom: 0.75rem;
+    color: #ffe9d6;
+}
+
+/* Also center h4 elements in the main cocktail list if needed */
+#CocktailList h4 {
+    text-align: center !important;
+}
